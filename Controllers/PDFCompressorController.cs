@@ -100,9 +100,8 @@ namespace pdf_compressor.Controllers
                         }
 
                         _logger.LogInformation(
-                                "Compression request received. JobId: {JobId}, FileName: {FileName}, Engine: {Engine}, Profile: {Profile}",
+                                "Compression request received. JobId: {JobId}, Engine: {Engine}, Profile: {Profile}",
                                 jobId,
-                                request.File.FileName,
                                 request.Engine,
                                 request.Profile
                         );
